@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Details — Sureshkumar P</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/project.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙</text></svg>" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Sureshkumar P</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="project-detail" id="projectDetail">
+    <div class="container">
+      <a href="index.html#projects" class="back-link">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Projects
+      </a>
+
+      <div id="projectContent">
+        <div class="project-detail-header">
+          <div class="project-detail-icon" id="detailIcon"></div>
+          <div>
+            <h1 class="project-detail-title" id="detailTitle"></h1>
+            <span class="project-badge" id="detailBadge"></span>
+          </div>
+        </div>
+
+        <p class="project-detail-summary" id="detailSummary"></p>
+
+        <div class="project-gallery" id="projectGallery"></div>
+
+        <div class="project-detail-grid">
+          <div class="project-detail-section">
+            <h2>Project Details</h2>
+            <ul id="detailList"></ul>
+          </div>
+          <div class="project-detail-section">
+            <h2>Specifications</h2>
+            <table class="spec-table" id="specTable"></table>
+          </div>
+        </div>
+
+        <div class="project-detail-section">
+          <h2>Key Contributions</h2>
+          <div class="contributions-grid" id="contributionsGrid"></div>
+        </div>
+
+        <div class="project-nav" id="projectNav"></div>
+      </div>
+
+      <div class="project-not-found" id="projectNotFound" style="display:none">
+        <h2>Project not found</h2>
+        <p>The project you're looking for doesn't exist.</p>
+        <a href="index.html#projects" class="btn btn-primary">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sureshkumar P. All rights reserved.</p>
+      <p>Mechanical Design Engineer</p>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
