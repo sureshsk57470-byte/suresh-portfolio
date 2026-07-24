@@ -5,7 +5,7 @@ var projectsData = {
     badgeClass: "plastic",
     icon: `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`,
     summary: "PC+ABS enclosure with IP65 protection. Injection molded, surface modeled in Creo Parametric. Successfully prototyped.",
-    images: ["pictures/AC-EV-Charger-Plastic.png"],
+    images: ["new-Pics/AC-EV-Charger-Plastic.jpeg"],
     details: [
       "Designed a compact, ergonomic AC EV charger enclosure using Creo Parametric, with a focus on aesthetics, functionality, and manufacturability.",
       "Developed complex surface models to achieve a modern, consumer-friendly appearance while maintaining structural integrity.",
@@ -33,7 +33,7 @@ var projectsData = {
     badgeClass: "plastic",
     icon: `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>`,
     summary: "IP65 rated USB Type-A & Type-C charging module enclosure. PC+ABS material, injection molded design in Creo.",
-    images: ["pictures/USB-Charger-socket-3D-view.png", "pictures/USB-Charger-socket-front-view.png"],
+    images: ["new-Pics/Two_modern_wall_socket_designs.jpeg"],
     details: [
       "Designed a dual-port USB charging module enclosure (Type-A and Type-C) for integrated use in public charging stations and kiosks.",
       "Created precision plastic part geometry to accommodate PCB assemblies, LED indicators, and sealing components within a compact form factor.",
@@ -61,7 +61,7 @@ var projectsData = {
     badgeClass: "sheetmetal",
     icon: `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M8 2v20M16 2v20M2 8h20M2 16h20"/></svg>`,
     summary: "IP42 sheet metal enclosure for compressor controllers. CRCA steel with powder-coated finish. Fabricated.",
-    images: ["pictures/Industrial-VFD-panels-IP42-Sheet-Metal.jpg"],
+    images: ["new-Pics/Industrial-VFD-panels-IP42-Sheet-Metal.jpeg"],
     details: [
       "Designed IP42 sheet metal enclosures for Variable Frequency Drive (VFD) compressor control systems.",
       "Optimized enclosure layout for heat dissipation, component mounting, and cable management using Creo Parametric.",
@@ -89,7 +89,7 @@ var projectsData = {
     badgeClass: "sheetmetal",
     icon: `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M12 2v20M2 12h20"/></svg>`,
     summary: "IP65 sheet metal enclosures for 60kW & 120kW DC fast chargers. CRCA steel, Creo Parametric design.",
-    images: ["pictures/DC-charger-60kW.png", "pictures/DC-charger-120kW-3D.png", "pictures/DC-charger-120kW-2D.png"],
+    images: ["new-Pics/DC-charger-120kW-3D.jpeg"],
     details: [
       "Developed robust sheet metal enclosures for 60kW and 120kW DC fast-charging stations, designed for outdoor installation.",
       "Engineered weatherproof IP65 enclosures with high-strength CRCA steel fabrication and powder-coated finish for corrosion resistance.",
@@ -117,7 +117,7 @@ var projectsData = {
     badgeClass: "sheetmetal",
     icon: `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`,
     summary: "IP65 sheet metal enclosures for 3.3kW–22kW AC chargers. Multiple power variants, Creo Parametric.",
-    images: ["pictures/AC-EV-Charger-sheet-metal.png"],
+    images: ["new-Pics/AC-EV-Charger-sheet-metal.jpeg"],
     details: [
       "Designed a scalable family of IP65 sheet metal enclosures for AC chargers ranging from 3.3kW to 22kW.",
       "Developed a modular platform architecture that allowed component reuse across 5 power variants, reducing tooling costs.",
