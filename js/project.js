@@ -11,9 +11,10 @@
     return;
   }
 
+  var content = document.getElementById('projectContent');
   var gallery = document.getElementById('projectGallery');
   if (project.images && project.images.length > 0) {
-    if (project.images.length === 1) {
+    if (project.images.length === 1 && slug !== 'robotic-automation-cell') {
       gallery.classList.add('project-gallery--single');
     }
     project.images.forEach(function (src) {
@@ -78,6 +79,15 @@
     nextLink.href = 'project.html?id=' + project.next;
     nextLink.innerHTML = projectsData[project.next].title + ' <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
     nav.appendChild(nextLink);
+  }
+
+  if (slug !== 'robotic-automation-cell') {
+    var detailGrid = document.getElementById('detailGrid');
+    var detailListSection = document.getElementById('detailListSection');
+    var specSection = document.getElementById('specSection');
+    content.classList.add('layout-rearranged');
+    detailGrid.parentNode.insertBefore(detailListSection, detailGrid);
+    specSection.parentNode.insertBefore(gallery, specSection.nextSibling);
   }
 
   document.title = project.title + ' — Sureshkumar P';
